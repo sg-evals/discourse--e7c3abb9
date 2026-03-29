@@ -18,7 +18,7 @@
     "chart.js": "3.5.1",
     "chartjs-plugin-datalabels": "2.2.0",
     "chrome-launcher": "^1.1.2",
-    "chrome-remote-interface": "^0.33.3",
+    "chrome-remote-interface": "^0.34.0",
     "concurrently": "^9.1.2",
     "ember-template-lint": "7.0.1",
     "esbuild": "^0.25.1",
